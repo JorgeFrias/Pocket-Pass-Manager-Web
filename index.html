@@ -1,335 +1,427 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-type="software" data-radius="round" data-ground="sand" data-buttons="arrow" data-motion>
 <head>
-    <meta charset="utf-8">
-    <title>Pocket Pass Manager: Offline Password Manager for iPhone</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Pocket Pass Manager is an offline password manager and 2FA authenticator for iPhone. Your vault stays encrypted on your device. No account, no cloud, no subscription.">
-    <link rel="canonical" href="https://www.pocketpassmanager.com/">
-    <!-- Link previews -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Pocket Pass Manager">
-    <meta property="og:title" content="Pocket Pass Manager: Offline Password Manager for iPhone">
-    <meta property="og:description" content="Passwords, two-factor codes and private notes that stay on your iPhone. No account, no cloud, no subscription.">
-    <meta property="og:url" content="https://www.pocketpassmanager.com/">
-    <meta property="og:image" content="https://www.pocketpassmanager.com/img/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The Pocket Pass Manager app icon">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@PocketPassApp">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Pocket Pass Manager",
-        "description": "An offline password manager and two-factor authenticator for iPhone. No account, no cloud, no subscription.",
-        "operatingSystem": "iOS",
-        "applicationCategory": "SecurityApplication",
-        "url": "https://www.pocketpassmanager.com/",
-        "downloadUrl": "https://apps.apple.com/us/app/pocket-pass-manager/id1563839314",
-        "image": "https://www.pocketpassmanager.com/img/og-image.jpg",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "name": "Reliby Solutions S.L." }
-    }
-    </script>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <!-- Google Analytics, loaded only after cookie consent -->
-    <script src="js/consent.js"></script>
-    <link rel="stylesheet" href="css/consent.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@900&family=Open+Sans:wght@400;600&display=swap">
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-    <!-- JQuery -->
-    <script defer src="https://code.jquery.com/jquery-3.7.0.min.js"
-        integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script> <!-- CSS -->
-    <link rel="stylesheet" href="css/primary.min.css" />
-    <!-- JS -->
-    <script defer src="js/index-animations.js"></script>
-    <!-- App Store Banner -->
-    <meta name="apple-itunes-app" content="app-id=1563839314">
-    <!-- Safari color palette -->
-    <meta name="theme-color" content="#000000">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pocket Pass Manager: password manager and 2FA codes for iPhone</title>
+<meta name="description" content="Pocket Pass Manager fills your logins and two-factor codes on iPhone. The vault is encrypted on your phone, with no account and no cloud. Free for 20 passwords.">
+<link rel="canonical" href="https://www.pocketpassmanager.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pocket Pass Manager">
+<meta property="og:title" content="Pocket Pass Manager: password manager and 2FA codes for iPhone">
+<meta property="og:description" content="Logins and two-factor codes, filled from the keyboard and kept only on your iPhone.">
+<meta property="og:url" content="https://www.pocketpassmanager.com/">
+<meta property="og:image" content="https://www.pocketpassmanager.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PocketPassApp">
+<link rel="icon" href="img/pocket_pass_manager_icon_rounded.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<meta name="theme-color" content="#fbfaf6">
+<meta name="apple-itunes-app" content="app-id=1563839314">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Pocket Pass Manager",
+  "description": "A password manager and two-factor authenticator for iPhone. The vault is encrypted on the phone, with no account and no cloud.",
+  "operatingSystem": "iOS",
+  "applicationCategory": "SecurityApplication",
+  "url": "https://www.pocketpassmanager.com/",
+  "downloadUrl": "https://apps.apple.com/us/app/pocket-pass-manager/id1563839314",
+  "image": "https://www.pocketpassmanager.com/share.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "Reliby Solutions S.L." }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #fbfaf6; --p-surface: #f2f0e8; --p-ink: #161514; --p-muted: #6b6a67;
+  --p-accent: #ffd60a; --p-accent-ink: #111111; --p-action: #161514; --p-action-ink: #fbfaf6;
+  --p-inv-bg: #161514; --p-inv-surface: #232221; --p-inv-ink: #fbfaf6; --p-inv-muted: #9b9a97;
+  --p-inv-accent: #ffd60a; --p-inv-accent-ink: #111111; --p-inv-action: #ffd60a; --p-inv-action-ink: #111111;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-text: "Outfit", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/marquee-row/moment.js">
+<!-- page CSS: the phone in the hero and the app captures inside their frames -->
+<style>
+  .nav__logo img { display: block; height: 22px; width: auto; }
+  .closing .nav__logo img { height: 26px; }
+  @media (max-width: 639px) { .nav .nav__logo img { height: 32px; } }
+
+  /* the hero's phone: the vault list as live HTML, cut by the frame's bottom */
+  .hero__art > .ly-piece--main.ppm-phone { left: 50%; top: var(--s-8); width: 316px; transform: translateX(-50%); }
+  .ppm-phone { background: #050505; border: 8px solid #1d1c1b; border-bottom: 0; border-radius: 48px 48px 0 0; color: #f5f5f2;
+               font: 400 14px/1.35 var(--font-text); padding: 14px 16px 0; min-height: 720px; box-shadow: 0 30px 60px -30px rgba(40, 30, 0, .45); }
+  @media (min-width: 640px) { .ppm-phone { -webkit-mask-image: linear-gradient(#000 calc(100% - 200px), transparent calc(100% - 40px)); mask-image: linear-gradient(#000 calc(100% - 200px), transparent calc(100% - 40px)); } }
+  .ppm-phone__status { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; padding: 0 8px 18px; }
+  .ppm-phone__add { display: flex; justify-content: flex-end; }
+  .ppm-phone__add span { width: 30px; height: 30px; border-radius: 50%; background: #ffd60a; color: #111; display: grid; place-items: center; font-size: 20px; line-height: 1; }
+  .ppm-phone h4 { font: 700 28px/1.1 Georgia, "Times New Roman", serif; margin: 6px 0 14px; letter-spacing: -0.01em; }
+  .ppm-phone__search { background: #1c1c1e; border-radius: 12px; padding: 9px 12px; color: #8e8e93; margin-bottom: 12px; }
+  .ppm-phone__alert { background: #1c1c1e; border-radius: 14px; padding: 10px 12px; display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; margin-bottom: 16px; }
+  .ppm-phone__alert small, .ppm-row small { color: #c7c7cc; font-size: 12.5px; }
+  .ppm-phone__alert b { font-weight: 500; }
+  .ppm-phone__alert i { grid-row: 1 / 3; grid-column: 2; align-self: center; font-style: normal; color: #ffd60a; font-weight: 600; }
+  .ppm-phone__label { color: #b4b4b9; font-size: 12.5px; margin: 0 0 6px 4px; }
+  .ppm-list { background: #1c1c1e; border-radius: 14px; margin-bottom: 14px; }
+  .ppm-row { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 9px 12px; border-top: 1px solid #2c2c2e; }
+  .ppm-row:first-child { border-top: 0; }
+  .ppm-row b { font-weight: 500; display: block; }
+  .ppm-code { font: 500 15px/1 var(--font-mono); letter-spacing: .04em; background: #2c2c2e; border-radius: 8px; padding: 6px 8px; }
+
+  /* the small card over the phone: one login filled, its three steps */
+  .hero__art > .ppm-fill { left: var(--s-6); bottom: var(--s-7); width: 280px; }
+  .ppm-fill { background: #fff; color: #161514; border-radius: 16px; padding: 14px 16px; font: 400 14px/1.4 var(--font-text); box-shadow: 0 18px 40px -18px rgba(40, 30, 0, .4); }
+  .ppm-fill__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .ppm-fill__head h5 { margin: 0; font: 500 15px/1.3 var(--font-text); }
+  .ppm-fill__chip { font-size: 13px; font-weight: 500; background: #fff4bf; color: #5c4a00; border-radius: 99px; padding: 2px 9px; }
+  .ppm-fill__line { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; }
+  .ppm-fill__line i { font-style: normal; color: #1f7a3f; }
+
+  /* app captures: each fills its frame, cut by the frame's edge, top first */
+  .shot { --p-h: 340px; }
+  .shot > .frame__img, .shot > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+  .shot--low > img { object-position: 50% 100%; }
+  #vault .shot { --p-h: 400px; }
+  .shot--price, .shot--faq { margin-top: var(--s-4); }
+  .shot--price { --p-h: 560px; }
+  .shot--faq { --p-h: 320px; }
+  #price .grid { align-items: stretch; }
+  #price .card--plan { height: 100%; }
+  #security .shot { --p-h: 100%; }
+  #check .shot { --p-h: 560px; }
+  #computer .shot > img { object-position: 50% 55%; }
+  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 590px; } #vault .shot { --p-h: 300px; } .hero__art > .ly-piece--main.ppm-phone { width: 280px; } }
+
+  .shot--copy > img { object-position: 50% 100%; }
+  @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
+  .hero__proof { margin: var(--s-5) 0 0; }
+  /* small laptops: the feature captures a little lower so both rows keep to their screens */
+  @media (min-width: 1024px) and (max-width: 1279px) { #everyday .shot { --p-h: 260px; } .shot--price { --p-h: 400px; } .shot--faq { --p-h: 260px; } }
+  /* the tablet, held upright: the three vault captures stay in one row; the split captures keep a real height */
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #everyday .shot { --p-h: max(260px, calc(100svh - 560px)); }
+    #vault .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    #vault .grid > :first-child { grid-column: span 8; }
+    #vault .grid > :last-child { grid-column: span 4; }
+    #vault .shot { --p-h: 520px; }
+    #security .shot, #check .shot { --p-h: 360px; }
+    #price .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #price .grid > :first-child { grid-column: 1 / -1; }
+    #price .grid > .card--plan { grid-column: auto; }
+    .shot--price { --p-h: 300px; }
+    #faq .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    #faq .grid > .span-5 { grid-column: span 5; }
+    #faq .grid > .faq { grid-column: 7 / -1; }
+  }
+  @media (max-width: 639px) {
+    #vault .shot:nth-child(n+2) { display: none; }
+    #security .shot { --p-h: 200px; }
+    #check .shot { --p-h: 320px; }
+    #computer .shot { --p-h: 320px; }
+    .shot--faq { --p-h: 220px; }
+    .shot--widget > img { object-position: 50% 50%; }
+  }
+  .point { display: grid; gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
+  .point:first-child { padding-top: 0; }
+  .point h3 { margin: 0; font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
+  .point p { margin: 0; max-width: 52ch; }
+</style>
 </head>
-
 <body>
-    <div class="container-fluid container-narrow header-composed">
-        <!-- Hero section -->
-        <div class="row dark-bg hero-section align-items-xl-center">
-            <!-- App Title -->
-            <div class="col-12 col-xl-6 hero-title">
-                <div class="">
-                    <!-- Logo -->
-                    <img src="/img/ppm-logo-white-color.svg" class="logo reveal-auto-slide-down"
-                        alt="Pocket Pass Manager">
-                    <!-- Title -->
-                    <p class="version-pill reveal-auto-slide-down">New version 3</p>
-                    <h1 class="reveal-auto-slide-down">The offline password manager</h1>
-                    <!-- Description -->
-                    <p class="lead reveal-auto-slide-down-2">Pocket Pass Manager keeps your passwords, two-factor codes
-                        and private notes on your iPhone, and nowhere else. <strong>No account, no cloud, no
-                            subscription.</strong></p>
-                    <!-- Download on the App Store badge -->
-                    <div class="d-flex align-items-center app-store-badge reveal-auto-slide-down-2">
-                        <a href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314" target="_blank"
-                            class="d-flex justify-content-center align-items-center growing-container">
-                            <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" class="img-fluid"
-                                alt="Download on the App Store">
+<!-- type: software
+     deal: hero collage, nav nav-cards, close close-type (dealt close-word, re-dealt: a three-word name cannot run across the wrap), footer footer-statement, rhythm dark-band, buttons arrow,
+           mark wordmark (the client's own logo SVG replaces it), ground sand, palette: the client's own yellow and ink (start.mjs brand)
+     moments: marquee-row in #vault (the kinds of secrets the vault holds)
+     effect: none; one pulsing diagram card in #security -->
 
-                            <img src="img/download-qr-card.png" class="growing-element download-qr position-absolute"
-                                alt="Download on the App Store" loading="lazy">
-                        </a>
-                        <p class="">Start for free!</p>
-                    </div>
-                </div>
-            </div>
-            <!-- Header video: app features fold into the app icon -->
-            <div class="col-12 col-xl-6 hero-video reveal-auto-slide-down-2">
-                <video autoplay muted loop playsinline preload="auto" poster="img/hero-3-poster.webp" aria-hidden="true">
-                    <source src="img/hero-3.mp4" type="video/mp4">
-                </video>
-                <script>if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const v = document.currentScript.previousElementSibling; v.removeAttribute('autoplay'); v.pause(); }</script>
-            </div>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><picture><source media="(max-width: 639px)" srcset="img/pocket_pass_manager_icon_rounded.svg"><img src="img/logo/ppm-logo-color.svg" alt="Pocket Pass Manager" width="214" height="22"></picture></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#everyday">Features <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#everyday">
+              <div class="panel shot"><img class="frame__img" src="img/app/copy.webp" alt="A login open in Pocket Pass Manager with Copy buttons for its username and password" loading="lazy"></div>
+              <span class="t-card">Everyday use</span>
+              <span class="t-small muted">Copy, search and fill in a tap</span>
+            </a>
+            <a class="menu-card span-4" href="#vault">
+              <div class="panel shot"><img class="frame__img" src="img/app/cards.webp" alt="A credit card saved in Pocket Pass Manager" loading="lazy"></div>
+              <span class="t-card">What it holds</span>
+              <span class="t-small muted">Logins, codes, cards, Wi-Fi, notes</span>
+            </a>
+            <a class="menu-card span-4" href="#computer">
+              <div class="panel shot"><img class="frame__img" src="img/app/computer.webp" alt="A laptop showing a login sent from an iPhone beside it" loading="lazy"></div>
+              <span class="t-card">On your computer</span>
+              <span class="t-small muted">Over your own Wi-Fi</span>
+            </a>
+          </div>
         </div>
-        <!-- Features section -->
-        <div class="row light-bg regular-section features-section d-flex align-items-center">
-            <div class="col-12" style="overflow-y: hidden">
-                <div class="title reveal-fade-in">
-                    <h2 class="">Features of the offline password manager</h2>
-                    <p class="lead">Simple, easy to use, yet packed with features.</p>
-                </div>
-                <!-- Carousel of images -->
-                <div class="previews reveal-slide-up">
-                    <div class="container-fluid p-0">
-                        <div class="scrolling-wrapper scrolling-container">
-                            <div class="scrolling-content">
-                                <!-- Screenshots from the App Store set (3.0) -->
-                                <div class="row flex-row flex-nowrap scrolling-width">
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-01.webp" alt="The offline password manager. No account, no cloud, no subscription." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-02.webp" alt="Built-in 2FA authenticator. Codes in AutoFill and on your Home Screen." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-03.webp" alt="Search everything: passwords, 2FA codes, cards and Wi-Fi in one place." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-04.webp" alt="Designed so you can reach with your thumb. Tap any field to copy it." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-duo-unfolded.webp" alt="And unfold your vault. Designed for iPhone Duo." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-05.webp" alt="Share with people you trust. End-to-end encrypted, no account, no cloud." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-06.webp" alt="Your cards, at hand. Tap to reveal, tap again for the security code." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-07.webp" alt="On-device security alerts that help protect your online life." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-08.webp" alt="Safe passwords: a different random password for each account." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-09.webp" alt="Simple access from other devices: Mac, Windows and Linux." loading="lazy">
-                                    </div>
-                                    <div class="col">
-                                        <img src="/img/screens/ppm3-10.webp" alt="Codes even on StandBy. Your next code at a glance." loading="lazy">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Buttons to move the images with a click -->
-                    <div class="scrolling-buttons d-flex justify-content-end">
-                        <button type="button" class="scrolling-button scrolling-button-left" aria-label="Previous screenshots">
-                            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        </button>
-                        <button type="button" class="scrolling-button scrolling-button-right" aria-label="Next screenshots">
-                            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- What's new in 3.0 -->
-        <div class="row light-bg regular-section whats-new-section">
-            <div class="col-12 reveal-fade-in">
-                <div class="title text-center">
-                    <p class="version-pill">New version 3</p>
-                    <h2>New in Pocket Pass Manager 3.0</h2>
-                </div>
-                <ul class="whats-new-grid">
-                    <li><h3>Redesigned for iOS 27</h3><p>Native sheets everywhere. Tap any field to copy it.</p></li>
-                    <li><h3>Search your whole vault</h3><p>From its own tab: passwords, codes, cards, Wi-Fi, notes and HomeKit.</p></li>
-                    <li><h3>Share with people you trust</h3><p>End-to-end encrypted. No account and no cloud.</p></li>
-                    <li><h3>Verification codes in AutoFill</h3><p>Right above the keyboard.</p></li>
-                    <li><h3>Widget for Home Screen and StandBy</h3><p>With your most used codes.</p></li>
-                    <li><h3>Safer by design</h3><p>When the app locks, nothing stays decrypted, and secrets are read only when you use them.</p></li>
-                    <li><h3>Made for iPhone Duo</h3><p>Unfold it to see your list and the selected item side by side.</p></li>
-                    <li><h3>Security report</h3><p>An offline check finds common and reused passwords, so you know what to change first.</p></li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Social Proof -->
-        <div class="row white-bg regular-section social-proof-section">
-            <!-- <div class="col-12 d-flex justify-content-center">
-                <div class="text-center">
-                    <h3 class="m-5">
-                        Trusted by over 3,500 users worldwide
-                    </h3>
-                </div>
-            </div> -->
-            
-            <!-- Description Section -->
-            <div class="col-12 d-flex justify-content-center">
-                <div class="app_description w-md-50" id="app_description">
-                    <h3>Streamlined password management, simplicity and top-notch security</h3>
-                    <p><strong>Streamlined UI.</strong> Native to iOS, it provides an elegant and user-friendly experience. <strong>Local Security.</strong> Your digital keys stay on your device, shielding them from online threats. <strong>Private Network Access.</strong> Open your vault in a browser on your Mac or PC over your own Wi-Fi, without the internet. <strong>Organized Access.</strong> Easily manage passwords, Authenticator codes, WiFi details, private notes, and credit card info. <strong>Authenticator Widget.</strong> Quickly access codes from your home screen for faster authentication. <strong>Biometric Quick Entry.</strong> Use Face ID or Touch ID for secure and immediate access. <strong>Offline Peace of Mind.</strong> No cloud involvement reduces digital exposure, ensuring complete security for your sensitive data.</p>
-                    <p><strong>Designed exclusively for iOS, Pocket Pass Manager brings straightforward security to your fingertips.</strong></p>
-                    <p><strong>Passwords and AutoFill.</strong> Save logins and fill them in Safari and other apps. Create strong passwords or easy-to-type passphrases with the built-in generator.</p>
-                    <p><strong>Built-in authenticator.</strong> Generate two-factor (2FA) codes, TOTP and HOTP, without a separate authenticator app. Scan a QR code to add one and link it to its login.</p>
-                    <p><strong>Everything else worth keeping safe.</strong> Credit cards, Wi-Fi networks you can share with a QR code, HomeKit and Matter setup codes, and secure notes.</p>
-                    <p><strong>Backups you control.</strong> Create an encrypted backup and keep it wherever you like, in iCloud Drive or anywhere else. Restore it on a new iPhone with your master password and your recovery code.</p>
-                    <p><strong>Free for up to 20 passwords, 10 authenticator codes and 5 notes.</strong> A one-time purchase removes the limits, with no subscription.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Server section -->
-        <div class="row light-bg regular-section server-section">
-            <div class="col-12 d-flex justify-content-center reveal-fade-in">
-                <div class="title text-center w-md-50">
-                    <h2 class="">Offline yet Ubiquitous</h2>
-                    <p class="lead">Even if your passwords don't travel the internet, you can seamlessly access them
-                        from other devices on the same local network.</p>
-                </div>
-            </div>
-            <div class="col-12 server-image reveal-scale">
-                <div class="d-flex justify-content-center">
-                    <img src="/img/sharing-with-devices.jpg" class="w-md-75"
-                        alt="PC and Mac can access the vault data from a web explorer." loading="lazy">
-                </div>
-                <div class="d-flex justify-content-center">
-                    <div class="access-from">
-                        <p class="text-center">Access from:</p>
-                        <strong>Mac</strong>
-                        <strong>PC</strong>
-                        <strong>Linux</strong>
-                        <strong>Android</strong>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Security/Privacy section -->
-        <div class="row dark-bg regular-section privacy-section d-flex align-content-center">
-            <div class="reveal-fade-in">
-                <div class="title text-center">
-                    <h2 class="">Privacy</h2>
-                    <p class="h2 d-flex align-content-center justify-content-center w-100">That's <img class=""
-                            src="img/pocket_pass_manager_icon_rounded.svg" alt="Pocket Pass Manager"></p>
-                </div>
-                <div class="d-flex justify-content-center">
-                    <p class="w-md-50 text-center lead">Pocket Pass Manager is 100% offline, making it not only secure
-                        but
-                        also private. The app doesn’t establish any internet connection, ensuring that we cannot collect
-                        any personal data. <strong>With Pocket Pass Manager, what you do is your concern, not
-                            ours.</strong></p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Last call to action section -->
-        <div class="row light-bg regular-section closing-section">
-            <div class="col-12 d-flex justify-content-center">
-                <div>
-                    <div class="text-center app-store-badge growing-container">
-                        <!-- Download on the App Store badge -->
-                        <a href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314" target="_blank"
-                            class="app-store-badge d-flex justify-content-center align-items-center">
-                            <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" class="img-fluid"
-                                alt="Download on the App Store" loading="lazy">
-
-                            <img src="img/download-qr-card.png" class="growing-element download-qr position-absolute"
-                                alt="Download on the App Store">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#security">Security</a></div>
+      <div class="nav__item"><a class="nav__link" href="#price">Price</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="support.html">Support</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone</a>
     </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-    <footer class="site-footer">
-        <div class="ft-inner">
-            <div class="ft-brand">
-                <a href="/"><img src="img/logo/ppm-logo-color.svg" alt="Pocket Pass Manager"></a>
-                <p>Your passwords, only on your iPhone.</p>
-                <a class="ft-social" href="https://x.com/PocketPassApp" aria-label="Pocket Pass Manager on X"><svg
-                        viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                    </svg></a>
-            </div>
-            <div class="ft-columns">
-                <nav aria-labelledby="ft-app">
-                    <h2 id="ft-app">App</h2>
-                    <ul>
-                        <li><a href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download on the
-                                App Store</a></li>
-                        <li><a href="support.html">Support</a></li>
-                        <li><a href="mailto:contact@reliby.com">Contact</a></li>
-                    </ul>
-                </nav>
-                <nav aria-labelledby="ft-legal">
-                    <h2 id="ft-legal">Legal</h2>
-                    <ul>
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="terms.html">Terms of Use</a></li>
-                        <li><a href="/#cookie-settings">Cookie settings</a></li>
-                    </ul>
-                </nav>
-                <nav aria-labelledby="ft-maker">
-                    <h2 id="ft-maker">From the maker</h2>
-                    <ul>
-                        <li><a href="https://jorgefrias.eu">Jorge Frias</a></li>
-                        <li><a href="https://theresume.monster/en?utm_source=pocketpassmanager&amp;utm_medium=referral">The
-                                Resume Monster</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div class="ft-bottom">
-                <p>© 2026 Reliby Solutions S.L.</p>
-                <p>Made with ❤️ by <a href="https://jorgefrias.eu">Jorge Frias</a></p>
-            </div>
+<main id="top">
+  <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Password manager and 2FA codes for iPhone</h1>
+        <p class="hero__lead">Pocket Pass Manager fills your logins and two-factor codes from the keyboard. The vault is encrypted on your iPhone and never leaves it unless you send a backup.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#security">See why it's safer</a>
         </div>
-    </footer>
+        <p class="hero__proof">Free for 20 passwords, 10 codes and 5 notes. One purchase removes the limits.</p>
+      </div>
+      <div class="hero__art span-6 start-7" role="img" aria-label="Pocket Pass Manager's vault on an iPhone, and a bank login filled with its two-factor code">
+        <div class="ly-piece ly-piece--main ppm-phone" aria-hidden="true">
+          <div class="ppm-phone__status"><span>09:41</span><span>5G</span></div>
+          <div class="ppm-phone__add"><span>+</span></div>
+          <h4>Your Vault</h4>
+          <div class="ppm-phone__search">Search</div>
+          <div class="ppm-phone__alert"><b>Security recommendations</b><small>2 logins share a password</small><i>2</i></div>
+          <p class="ppm-phone__label">Just added</p>
+          <div class="ppm-list">
+            <div class="ppm-row"><span><b>Northwind Bank</b><small>alexmorgan</small></span><span class="ppm-code">334 510</span></div>
+            <div class="ppm-row"><span><b>Lumen Mail</b><small>alex@lumenmail.com</small></span><span class="ppm-code">793 469</span></div>
+            <div class="ppm-row"><span><b>Wavelength TV</b><small>alexmorgan</small></span></div>
+          </div>
+          <p class="ppm-phone__label">A</p>
+          <div class="ppm-list">
+            <div class="ppm-row"><span><b>Atlas Travel</b><small>alexmorgan</small></span></div>
+            <div class="ppm-row"><span><b>Cobalt Cloud</b><small>alex@cobalt.example</small></span></div>
+            <div class="ppm-row"><span><b>Harbor Health</b><small>alexmorgan</small></span></div>
+          </div>
+        </div>
+        <div class="ly-piece ppm-fill" aria-hidden="true" data-ly-steps="700">
+          <div class="ppm-fill__head"><h5>Northwind Bank</h5><span class="ppm-fill__chip" data-step data-step-at="4">Signed in</span></div>
+          <div class="ppm-fill__line" data-step><i>✓</i><span>Username <b>alexmorgan</b></span></div>
+          <div class="ppm-fill__line" data-step><i>✓</i><span>Password filled with Face ID</span></div>
+          <div class="ppm-fill__line" data-step><i>✓</i><span>Code <b>334 510</b> above the keyboard</span></div>
+        </div>
+      </div>
+    </div></div>
+  </section>
 
-    <!-- Scripts -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-        $(".growing-container").hover(
-            function () {
-                // In
-                $(" .growing-element ").addClass('grow');
-            }, function () {
-                // Out
-                $(" .growing-element ").removeClass('grow');
-            }
-        );
-        });
-    </script>
+  <section class="section g2" id="everyday" aria-labelledby="everyday-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="everyday-h">Passwords and codes in one tap. <span class="muted">Built for one hand.</span></h2>
+        </div>
+        <div class="grid">
+          <article class="card card--row card--open span-6">
+            <h3>Copies a password with one tap</h3>
+            <p>Open a login and tap its username, password or email to copy it.</p>
+            <div class="panel shot shot--copy"><img class="frame__img" src="img/app/copy.webp" alt="Northwind Bank open in the app, with Copy buttons for username, password and email" loading="lazy"></div>
+          </article>
+          <article class="card card--row card--open span-6">
+            <h3>Searches every password and code</h3>
+            <p>Passwords, codes, cards, Wi-Fi, notes and HomeKit codes come up together as you type.</p>
+            <div class="panel shot"><img class="frame__img" src="img/app/search.webp" alt="A search for Northwind showing its password and its one-time code" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-6">
+          <h3>Fills 2FA codes above the keyboard</h3>
+          <p>Scan the QR code once. AutoFill then offers the six digits above the keyboard.</p>
+          <div class="panel shot shot--low"><img class="frame__img" src="img/app/codes.webp" alt="Two-factor codes for Northwind Bank and Orbit Music, each with a copy button" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-6">
+          <h3>Shows 2FA codes on the Home Screen</h3>
+          <p>A widget keeps your most used codes on the Home Screen and in StandBy.</p>
+          <div class="panel shot shot--widget"><img class="frame__img" src="img/app/widget.webp" alt="The Pocket Pass Manager widget on the Home Screen with a See OTP button" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="vault" aria-labelledby="vault-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="vault-h">Every password, code and card in one vault. <span class="muted">Wi-Fi and notes sit beside them.</span></h2>
+      </div>
+      <div class="grid">
+        <div class="panel shot span-8"><img class="frame__img" src="img/app/duo.webp" alt="The vault unfolded on iPhone Duo: the list of logins beside Northwind Bank, open with its copy buttons" loading="lazy"></div>
+        <div class="panel shot span-4"><img class="frame__img" src="img/app/cards.webp" alt="A Visa card saved in the app, with copy buttons for number, expiry date and CVV" loading="lazy"></div>
+      </div>
+      <div class="vault-words" data-moment="marquee-row" data-moment-opts='{"speed": 32}'>
+        <ul class="mo-mq__track" data-edge-free><li>Passwords</li><li>Two-factor codes</li><li>Recovery codes</li><li>Credit cards</li><li>Wi-Fi networks</li><li>Secure notes</li><li>HomeKit codes</li><li>Matter codes</li><li>Passphrases</li><li>Sign in with Apple</li><li>Sign in with Google</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2 ground-inverse" id="security" aria-labelledby="security-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="security-h">Why your passwords are safer here. <span class="muted">There is no server to break into.</span></h2>
+        </div>
+        <div class="grid grid--top">
+          <div class="span-6">
+            <div class="point"><h3>No server holding your passwords</h3><p>Cloud password managers keep millions of vaults on their servers. Yours stays on your iPhone, so there is no pile of vaults to steal.</p></div>
+            <div class="point"><h3>No account linked to your passwords</h3><p>There is no sign-up, email or reset link. Nobody can talk a help desk into opening your vault, including us.</p></div>
+            <div class="point"><h3>Passwords encrypted with AES-256</h3><p>The vault is an encrypted database, opened with your master password, Face ID or Touch ID.</p></div>
+          </div>
+          <div class="panel span-6 start-7">
+            <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "hub", "alt": "The vault stays on the iPhone. It fills logins in Safari and apps, sends encrypted backups to iCloud Drive, shares by AirDrop and opens on a computer over the home Wi-Fi.", "center": {"label": "Your iPhone", "icon": "ui:lock"}, "spokes": [{"label": "Safari and apps", "icon": "safari"}, {"label": "iCloud Drive backup", "icon": "si:icloud"}, {"label": "AirDrop share", "icon": "ui:send"}, {"label": "Your computer", "icon": "ui:monitor"}], "motion": {"cycle": 3.2}}</script></div>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <div class="point"><h3>Locked passwords stay encrypted</h3><p>When the app locks, nothing stays decrypted. Each secret is read only when you copy or fill it.</p></div>
+          <div class="point"><h3>Password backups only you can open</h3><p>A backup needs your master password and your recovery code. Keep it in iCloud Drive or anywhere you like.</p></div>
+          <div class="point"><h3>Password sharing without a server</h3><p>A share is encrypted for one person you trust and sent by AirDrop, Messages or Mail.</p></div>
+        </div>
+        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/app/share.webp" alt="The Share securely sheet: pick what to share, choose who, send the file" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="check" aria-labelledby="check-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="check-h">Security checks you can make yourself</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <div class="point"><h3>Turn on Airplane Mode on your iPhone</h3><p>Every feature keeps working, because the app never connects to the internet.</p></div>
+          <div class="point"><h3>Run the password security report</h3><p>It finds common and reused passwords on your iPhone and sends nothing anywhere.</p></div>
+          <div class="point"><h3>Read the Pocket Pass Manager privacy policy</h3><p>The app has no analytics and no tracking. <a class="link" href="privacy.html">Read the privacy policy</a></p></div>
+        </div>
+        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/app/report.webp" alt="The security report: 4 logins need a new password, checked on this iPhone" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="price" style="--hm: 2" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-4 stack-4">
+          <h2 id="price-h">Price</h2>
+          <p>Both include AutoFill, Face ID, the widget, backups, sharing and the security report.</p>
+          <div class="panel shot shot--price"><img class="frame__img" src="img/app/generator.webp" alt="The password generator making a 20-character random password" loading="lazy"></div>
+        </div>
+        <article class="card card--plan span-4 start-5">
+          <h3>Free</h3>
+          <p class="muted">For trying it with your main accounts</p>
+          <p class="plan__price">No cost, no time limit</p>
+          <ul class="checks"><li>20 passwords</li><li>10 two-factor codes</li><li>5 secure notes</li><li>Cards and Wi-Fi networks</li><li>AutoFill with Face ID</li><li>No account to create</li></ul>
+        </article>
+        <article class="card card--plan span-4 start-9 is-featured">
+          <h3>Unlimited</h3>
+          <p class="muted">For your whole vault, paid once</p>
+          <p class="plan__price">One-time purchase</p>
+          <ul class="checks"><li>Unlimited passwords</li><li>Unlimited two-factor codes</li><li>Unlimited notes</li><li>Unlimited cards and Wi-Fi</li><li>Paid once, no subscription</li><li>Restored on a new iPhone</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="computer" aria-labelledby="computer-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="computer-h">Your passwords on your computer. <span class="muted">Over your own Wi-Fi, not the internet.</span></h2>
+        <p>Tap Access on a login, then open the address it shows in a browser on a Mac, Windows or Linux computer on the same network.</p>
+      </div>
+      <div class="panel shot fill"><img class="frame__img" src="img/app/computer.webp" alt="A MacBook showing a login sent from the iPhone beside it" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="faq-h">Questions</h2>
+          <p class="muted">Something else? The maker answers every email.</p>
+          <a class="link" href="mailto:contact@reliby.com">Email the maker</a>
+          <div class="panel shot shot--faq"><img class="frame__img" src="img/app/vault.webp" alt="The vault list in Pocket Pass Manager with security recommendations at the top" loading="lazy"></div>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>What if I lose my iPhone?</h3><p>Restore your latest backup on the new iPhone with your master password and recovery code. Without a backup, the vault goes with the phone.</p></div>
+          <div class="faq__item"><h3>Can you reset my master password?</h3><p>No. We have no copy of your vault or your password, so nobody can reset it.</p></div>
+          <div class="faq__item"><h3>Does the app work on iPad, Mac or Android?</h3><p>The app is for iPhone only. On a computer you open your vault in a browser over your Wi-Fi.</p></div>
+          <div class="faq__item"><h3>Can I bring my passwords from another app?</h3><p>Yes. Export a CSV file from your old password manager and import it.</p></div>
+          <div class="faq__item"><h3>Who makes Pocket Pass Manager?</h3><p>Jorge Frias, an independent developer in Spain, through Reliby Solutions S.L.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--statement g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Download Pocket Pass Manager</h2>
+        <p>Free for 20 passwords, 10 codes and 5 notes. No account to create.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="img/logo/ppm-logo-color.svg" alt="Pocket Pass Manager" width="252" height="26"></a>
+          <p class="footer__lede">A password manager and authenticator that keeps your vault on your iPhone. Product names and logos are trademarks of their owners.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>App</h3><ul><li><a href="#everyday">Features</a></li><li><a href="#security">Security</a></li><li><a href="#price">Price</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Help</h3><ul><li><a href="support.html">Support</a></li><li><a href="#faq">Questions</a></li><li><a href="mailto:contact@reliby.com">Email us</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Maker</h3><ul><li><a href="https://jorgefrias.eu">Jorge Frias</a></li><li><a href="https://x.com/PocketPassApp">Pocket Pass on X</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Reliby Solutions S.L.</span>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
 </body>
-
 </html>
