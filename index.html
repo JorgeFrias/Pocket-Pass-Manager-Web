@@ -100,7 +100,7 @@ h2, .t-h2 { font-size: calc(var(--t-h2) * 0.9); line-height: 1.18; }
   #price .grid { align-items: stretch; }
   #price .card--plan { height: 100%; }
   #security .shot { --p-h: 100%; }
-  #check .shot { --p-h: 560px; }
+  #check .shot { --p-h: 552px; }
   @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 216px; } .shot--price { --p-h: 520px; } #vault .shot { --p-h: 300px; } }
 
   @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
@@ -125,11 +125,19 @@ h2, .t-h2 { font-size: calc(var(--t-h2) * 0.9); line-height: 1.18; }
   }
   @media (max-width: 639px) {
     #vault .shot:nth-child(n+2) { display: none; }
+    /* one picture on a phone: it takes the screen's height left under the heading and above the words */
+    #vault .wrap > .grid { flex: 1 1 0; grid-template-rows: minmax(0, 1fr); }
     #security .shot { --p-h: 200px; }
     #check .shot { --p-h: 320px; }
     .shot--faq { --p-h: 220px; }
   }
   /* the marquee of item kinds stays in the text face: Merriweather is for titles */
+  /* under 720 the four cards stack in one column: the two halves follow their content and meet at the
+     cards' own gap, so every stacked card sits the same distance apart */
+  @media (max-width: 719px) {
+    #everyday > .wrap { grid-template-rows: auto auto; row-gap: var(--card-gap); }
+  }
+  @media (min-width: 640px) and (max-width: 719px) { #everyday .shot { --p-h: 232px; } #security .shot { --p-h: 260px; } #security .group .panel { --p-h: 196px; } }
   .vault-words li { font-family: var(--font-text); font-weight: 500; letter-spacing: -0.02em; }
   .footer__lede, .btn--xl { font-family: var(--font-text); font-weight: 400; letter-spacing: -0.01em; }
   .btn--xl { font-weight: 500; }
