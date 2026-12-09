@@ -71,26 +71,8 @@
   .closing .nav__logo img { height: 26px; }
   @media (max-width: 639px) { .nav .nav__logo img { height: 32px; } }
 
-  /* the hero's phone: the vault list as live HTML, cut by the frame's bottom */
-  .hero__art > .ly-piece--main.ppm-phone { left: 50%; top: var(--s-8); width: 316px; transform: translateX(-50%); }
-  .ppm-phone { background: #050505; border: 8px solid #1d1c1b; border-bottom: 0; border-radius: 48px 48px 0 0; color: #f5f5f2;
-               font: 400 14px/1.35 var(--font-text); padding: 14px 16px 0; min-height: 720px; box-shadow: 0 30px 60px -30px rgba(40, 30, 0, .45); }
-  @media (min-width: 640px) { .ppm-phone { -webkit-mask-image: linear-gradient(#000 calc(100% - 200px), transparent calc(100% - 40px)); mask-image: linear-gradient(#000 calc(100% - 200px), transparent calc(100% - 40px)); } }
-  .ppm-phone__status { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; padding: 0 8px 18px; }
-  .ppm-phone__add { display: flex; justify-content: flex-end; }
-  .ppm-phone__add span { width: 30px; height: 30px; border-radius: 50%; background: #ffd60a; color: #111; display: grid; place-items: center; font-size: 20px; line-height: 1; }
-  .ppm-phone h4 { font: 700 28px/1.1 Georgia, "Times New Roman", serif; margin: 6px 0 14px; letter-spacing: -0.01em; }
-  .ppm-phone__search { background: #1c1c1e; border-radius: 12px; padding: 9px 12px; color: #8e8e93; margin-bottom: 12px; }
-  .ppm-phone__alert { background: #1c1c1e; border-radius: 14px; padding: 10px 12px; display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; margin-bottom: 16px; }
-  .ppm-phone__alert small, .ppm-row small { color: #c7c7cc; font-size: 12.5px; }
-  .ppm-phone__alert b { font-weight: 500; }
-  .ppm-phone__alert i { grid-row: 1 / 3; grid-column: 2; align-self: center; font-style: normal; color: #ffd60a; font-weight: 600; }
-  .ppm-phone__label { color: #b4b4b9; font-size: 12.5px; margin: 0 0 6px 4px; }
-  .ppm-list { background: #1c1c1e; border-radius: 14px; margin-bottom: 14px; }
-  .ppm-row { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 9px 12px; border-top: 1px solid #2c2c2e; }
-  .ppm-row:first-child { border-top: 0; }
-  .ppm-row b { font-weight: 500; display: block; }
-  .ppm-code { font: 500 15px/1 var(--font-mono); letter-spacing: .04em; background: #2c2c2e; border-radius: 8px; padding: 6px 8px; }
+  /* the hero's mockup fills its frame; the fill card sits in its clear lower-left */
+  .hero__art > .ly-piece--main.ppm-hero { inset: 0; left: 0; top: 0; width: 100%; height: 100%; transform: none; object-fit: cover; object-position: 50% 0; }
 
   /* the small card over the phone: one login filled, its three steps */
   .hero__art > .ppm-fill { left: var(--s-6); bottom: var(--s-7); width: 280px; }
@@ -103,8 +85,8 @@
 
   /* app captures: each fills its frame, cut by the frame's edge, top first */
   .shot { --p-h: 340px; }
-  .shot > .frame__img, .shot > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
-  .shot--low > img { object-position: 50% 100%; }
+  .shot > .frame__img, .shot > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
+  #computer .shot > img { object-position: 50% 50%; }
   #vault .shot { --p-h: 400px; }
   .shot--price, .shot--faq { margin-top: var(--s-4); }
   .shot--price { --p-h: 560px; }
@@ -113,10 +95,8 @@
   #price .card--plan { height: 100%; }
   #security .shot { --p-h: 100%; }
   #check .shot { --p-h: 560px; }
-  #computer .shot > img { object-position: 50% 55%; }
-  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 590px; } #vault .shot { --p-h: 300px; } .hero__art > .ly-piece--main.ppm-phone { width: 280px; } }
+  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 590px; } #vault .shot { --p-h: 300px; } }
 
-  .shot--copy > img { object-position: 50% 100%; }
   @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
   .hero__proof { margin: var(--s-5) 0 0; }
   /* small laptops: the feature captures a little lower so both rows keep to their screens */
@@ -143,10 +123,17 @@
     #check .shot { --p-h: 320px; }
     #computer .shot { --p-h: 320px; }
     .shot--faq { --p-h: 220px; }
-    .shot--widget > img { object-position: 50% 50%; }
   }
   .point { display: grid; gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
   .point:first-child { padding-top: 0; }
+  .point:last-child { border-bottom: 0; padding-bottom: 0; }
+  @media (min-width: 1024px) {
+    /* the first security screen: points and diagram share its full height */
+    #security .group > .grid { align-items: stretch; }
+    #security .group > .grid > .span-6:first-child { display: flex; flex-direction: column; justify-content: space-between; }
+    #security .group > .grid > .panel { display: flex; }
+    #security .group > .grid > .panel > .dg { flex: 1; }
+  }
   .point h3 { margin: 0; font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
   .point p { margin: 0; max-width: 52ch; }
 </style>
@@ -168,17 +155,17 @@
         <div class="nav__menu">
           <div class="wrap grid">
             <a class="menu-card span-4" href="#everyday">
-              <div class="panel shot"><img class="frame__img" src="img/app/copy.webp" alt="A login open in Pocket Pass Manager with Copy buttons for its username and password" loading="lazy"></div>
+              <div class="panel shot"><img class="frame__img" src="img/mockups/copy.webp" alt="A login open in Pocket Pass Manager with Copy buttons for its username and password" loading="lazy"></div>
               <span class="t-card">Everyday use</span>
               <span class="t-small muted">Copy, search and fill in a tap</span>
             </a>
             <a class="menu-card span-4" href="#vault">
-              <div class="panel shot"><img class="frame__img" src="img/app/cards.webp" alt="A credit card saved in Pocket Pass Manager" loading="lazy"></div>
+              <div class="panel shot"><img class="frame__img" src="img/mockups/card.webp" alt="A credit card saved in Pocket Pass Manager" loading="lazy"></div>
               <span class="t-card">What it holds</span>
               <span class="t-small muted">Logins, codes, cards, Wi-Fi, notes</span>
             </a>
             <a class="menu-card span-4" href="#computer">
-              <div class="panel shot"><img class="frame__img" src="img/app/computer.webp" alt="A laptop showing a login sent from an iPhone beside it" loading="lazy"></div>
+              <div class="panel shot"><img class="frame__img" src="img/mockups/computer.webp" alt="A laptop showing a login sent from an iPhone beside it" loading="lazy"></div>
               <span class="t-card">On your computer</span>
               <span class="t-small muted">Over your own Wi-Fi</span>
             </a>
@@ -212,25 +199,7 @@
         <p class="hero__proof">Free for 20 passwords, 10 codes and 5 notes. One purchase removes the limits.</p>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="Pocket Pass Manager's vault on an iPhone, and a bank login filled with its two-factor code">
-        <div class="ly-piece ly-piece--main ppm-phone" aria-hidden="true">
-          <div class="ppm-phone__status"><span>09:41</span><span>5G</span></div>
-          <div class="ppm-phone__add"><span>+</span></div>
-          <h4>Your Vault</h4>
-          <div class="ppm-phone__search">Search</div>
-          <div class="ppm-phone__alert"><b>Security recommendations</b><small>2 logins share a password</small><i>2</i></div>
-          <p class="ppm-phone__label">Just added</p>
-          <div class="ppm-list">
-            <div class="ppm-row"><span><b>Northwind Bank</b><small>alexmorgan</small></span><span class="ppm-code">334 510</span></div>
-            <div class="ppm-row"><span><b>Lumen Mail</b><small>alex@lumenmail.com</small></span><span class="ppm-code">793 469</span></div>
-            <div class="ppm-row"><span><b>Wavelength TV</b><small>alexmorgan</small></span></div>
-          </div>
-          <p class="ppm-phone__label">A</p>
-          <div class="ppm-list">
-            <div class="ppm-row"><span><b>Atlas Travel</b><small>alexmorgan</small></span></div>
-            <div class="ppm-row"><span><b>Cobalt Cloud</b><small>alex@cobalt.example</small></span></div>
-            <div class="ppm-row"><span><b>Harbor Health</b><small>alexmorgan</small></span></div>
-          </div>
-        </div>
+        <img class="ly-piece ly-piece--main ppm-hero" src="img/mockups/hero.webp" alt="" width="1200" height="1500" fetchpriority="high">
         <div class="ly-piece ppm-fill" aria-hidden="true" data-ly-steps="700">
           <div class="ppm-fill__head"><h5>Northwind Bank</h5><span class="ppm-fill__chip" data-step data-step-at="4">Signed in</span></div>
           <div class="ppm-fill__line" data-step><i>✓</i><span>Username <b>alexmorgan</b></span></div>
@@ -251,12 +220,12 @@
           <article class="card card--row card--open span-6">
             <h3>Copies a password with one tap</h3>
             <p>Open a login and tap its username, password or email to copy it.</p>
-            <div class="panel shot shot--copy"><img class="frame__img" src="img/app/copy.webp" alt="Northwind Bank open in the app, with Copy buttons for username, password and email" loading="lazy"></div>
+            <div class="panel shot"><img class="frame__img" src="img/mockups/copy.webp" alt="Northwind Bank open in the app, with Copy buttons for username, password and email" loading="lazy"></div>
           </article>
           <article class="card card--row card--open span-6">
             <h3>Searches every password and code</h3>
             <p>Passwords, codes, cards, Wi-Fi, notes and HomeKit codes come up together as you type.</p>
-            <div class="panel shot"><img class="frame__img" src="img/app/search.webp" alt="A search for Northwind showing its password and its one-time code" loading="lazy"></div>
+            <div class="panel shot"><img class="frame__img" src="img/mockups/search.webp" alt="A search for Northwind showing its password and its one-time code" loading="lazy"></div>
           </article>
         </div>
       </div>
@@ -264,12 +233,12 @@
         <article class="card card--row card--open span-6">
           <h3>Fills 2FA codes above the keyboard</h3>
           <p>Scan the QR code once. AutoFill then offers the six digits above the keyboard.</p>
-          <div class="panel shot shot--low"><img class="frame__img" src="img/app/codes.webp" alt="Two-factor codes for Northwind Bank and Orbit Music, each with a copy button" loading="lazy"></div>
+          <div class="panel shot"><img class="frame__img" src="img/mockups/autofill.webp" alt="A verification code field with 334 510 offered above the keyboard, from Pocket Pass Manager" loading="lazy"></div>
         </article>
         <article class="card card--row card--open span-6">
           <h3>Shows 2FA codes on the Home Screen</h3>
           <p>A widget keeps your most used codes on the Home Screen and in StandBy.</p>
-          <div class="panel shot shot--widget"><img class="frame__img" src="img/app/widget.webp" alt="The Pocket Pass Manager widget on the Home Screen with a See OTP button" loading="lazy"></div>
+          <div class="panel shot"><img class="frame__img" src="img/mockups/widget.webp" alt="The Pocket Pass Manager widget on the Home Screen with a See OTP button" loading="lazy"></div>
         </article>
       </div>
     </div>
@@ -282,7 +251,7 @@
       </div>
       <div class="grid">
         <div class="panel shot span-8"><img class="frame__img" src="img/app/duo.webp" alt="The vault unfolded on iPhone Duo: the list of logins beside Northwind Bank, open with its copy buttons" loading="lazy"></div>
-        <div class="panel shot span-4"><img class="frame__img" src="img/app/cards.webp" alt="A Visa card saved in the app, with copy buttons for number, expiry date and CVV" loading="lazy"></div>
+        <div class="panel shot span-4"><img class="frame__img" src="img/mockups/card.webp" alt="A Visa card saved in the app, with copy buttons for number, expiry date and CVV" loading="lazy"></div>
       </div>
       <div class="vault-words" data-moment="marquee-row" data-moment-opts='{"speed": 32}'>
         <ul class="mo-mq__track" data-edge-free><li>Passwords</li><li>Two-factor codes</li><li>Recovery codes</li><li>Credit cards</li><li>Wi-Fi networks</li><li>Secure notes</li><li>HomeKit codes</li><li>Matter codes</li><li>Passphrases</li><li>Sign in with Apple</li><li>Sign in with Google</li></ul>
@@ -313,7 +282,7 @@
           <div class="point"><h3>Password backups only you can open</h3><p>A backup needs your master password and your recovery code. Keep it in iCloud Drive or anywhere you like.</p></div>
           <div class="point"><h3>Password sharing without a server</h3><p>A share is encrypted for one person you trust and sent by AirDrop, Messages or Mail.</p></div>
         </div>
-        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/app/share.webp" alt="The Share securely sheet: pick what to share, choose who, send the file" loading="lazy"></div>
+        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/mockups/share.webp" alt="The Share securely sheet: pick what to share, choose who, send the file" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -329,7 +298,7 @@
           <div class="point"><h3>Run the password security report</h3><p>It finds common and reused passwords on your iPhone and sends nothing anywhere.</p></div>
           <div class="point"><h3>Read the Pocket Pass Manager privacy policy</h3><p>The app has no analytics and no tracking. <a class="link" href="privacy.html">Read the privacy policy</a></p></div>
         </div>
-        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/app/report.webp" alt="The security report: 4 logins need a new password, checked on this iPhone" loading="lazy"></div>
+        <div class="panel shot span-6 start-7"><img class="frame__img" src="img/mockups/report.webp" alt="The security report: 4 logins need a new password, checked on this iPhone" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -340,7 +309,7 @@
         <div class="span-4 stack-4">
           <h2 id="price-h">Price</h2>
           <p>Both include AutoFill, Face ID, the widget, backups, sharing and the security report.</p>
-          <div class="panel shot shot--price"><img class="frame__img" src="img/app/generator.webp" alt="The password generator making a 20-character random password" loading="lazy"></div>
+          <div class="panel shot shot--price"><img class="frame__img" src="img/mockups/generator.webp" alt="The password generator making a 20-character random password" loading="lazy"></div>
         </div>
         <article class="card card--plan span-4 start-5">
           <h3>Free</h3>
@@ -364,7 +333,7 @@
         <h2 id="computer-h">Your passwords on your computer. <span class="muted">Over your own Wi-Fi, not the internet.</span></h2>
         <p>Tap Access on a login, then open the address it shows in a browser on a Mac, Windows or Linux computer on the same network.</p>
       </div>
-      <div class="panel shot fill"><img class="frame__img" src="img/app/computer.webp" alt="A MacBook showing a login sent from the iPhone beside it" loading="lazy"></div>
+      <div class="panel shot fill"><img class="frame__img" src="img/mockups/computer.webp" alt="A MacBook showing a login sent from the iPhone beside it" loading="lazy"></div>
     </div>
   </section>
 
@@ -375,7 +344,7 @@
           <h2 id="faq-h">Questions</h2>
           <p class="muted">Something else? The maker answers every email.</p>
           <a class="link" href="mailto:contact@reliby.com">Email the maker</a>
-          <div class="panel shot shot--faq"><img class="frame__img" src="img/app/vault.webp" alt="The vault list in Pocket Pass Manager with security recommendations at the top" loading="lazy"></div>
+          <div class="panel shot shot--faq"><img class="frame__img" src="img/mockups/vault.webp" alt="The vault list in Pocket Pass Manager with security recommendations at the top" loading="lazy"></div>
         </div>
         <div class="faq span-6 start-7">
           <div class="faq__item"><h3>What if I lose my iPhone?</h3><p>Restore your latest backup on the new iPhone with your master password and recovery code. Without a backup, the vault goes with the phone.</p></div>
