@@ -37,7 +37,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Outfit:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/system.css">
 <link rel="stylesheet" href="assets/ui/cards.css">
 <link rel="stylesheet" href="assets/motion/motion.css">
@@ -50,13 +50,17 @@
   --p-accent: #ffd60a; --p-accent-ink: #111111; --p-action: #161514; --p-action-ink: #fbfaf6;
   --p-inv-bg: #161514; --p-inv-surface: #232221; --p-inv-ink: #fbfaf6; --p-inv-muted: #9b9a97;
   --p-inv-accent: #ffd60a; --p-inv-accent-ink: #111111; --p-inv-action: #ffd60a; --p-inv-action-ink: #111111;
-  --font-display: "Outfit", system-ui, sans-serif;
+  --font-display: "Merriweather", Georgia, serif;
   --font-text: "Outfit", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 400;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
+  --display-weight: 700;
+  --display-tracking: -0.015em;
+  --display-tracking-xl: -0.02em;
+  --ly-scale: 0.84;
 }
+/* Merriweather runs wider than Outfit: the same headings, a step smaller */
+h1, .t-h1 { font-size: calc(var(--t-h1) * 0.84); line-height: 1.1; }
+h2, .t-h2 { font-size: calc(var(--t-h2) * 0.9); line-height: 1.18; }
 </style>
 <link rel="stylesheet" href="assets/diagrams/diagram.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -97,7 +101,7 @@
   #price .card--plan { height: 100%; }
   #security .shot { --p-h: 100%; }
   #check .shot { --p-h: 560px; }
-  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 520px; } #vault .shot { --p-h: 300px; } }
+  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 216px; } .shot--price { --p-h: 520px; } #vault .shot { --p-h: 300px; } }
 
   @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
   .hero__proof { margin: var(--s-5) 0 0; }
@@ -125,6 +129,10 @@
     #check .shot { --p-h: 320px; }
     .shot--faq { --p-h: 220px; }
   }
+  /* the marquee of item kinds stays in the text face: Merriweather is for titles */
+  .vault-words li { font-family: var(--font-text); font-weight: 500; letter-spacing: -0.02em; }
+  .footer__lede, .btn--xl { font-family: var(--font-text); font-weight: 400; letter-spacing: -0.01em; }
+  .btn--xl { font-weight: 500; }
   .point { display: grid; gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
   .point:first-child { padding-top: 0; }
   .point:last-child { border-bottom: 0; padding-bottom: 0; }

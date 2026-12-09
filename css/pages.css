@@ -6,6 +6,8 @@
 @media (max-width: 639px) { .nav .nav__logo img { height: 32px; } }
 .menu-card .panel > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
 .legal-links { display: flex; gap: var(--s-6); }
+/* Merriweather is for titles; the footer paragraph stays in the text face */
+.footer__lede { font-family: var(--font-text); font-weight: 400; letter-spacing: -0.01em; }
 
 /* the page head: title on the left, the short version on the right */
 
