@@ -32,7 +32,7 @@
   "downloadUrl": "https://apps.apple.com/us/app/pocket-pass-manager/id1563839314",
   "image": "https://www.pocketpassmanager.com/share.jpg",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "publisher": { "@type": "Organization", "name": "Reliby Solutions S.L." }
+  "publisher": { "@type": "Person", "name": "Jorge Frias", "url": "https://jorgefrias.eu" }
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,7 +86,9 @@
   /* app captures: each fills its frame, cut by the frame's edge, top first */
   .shot { --p-h: 340px; }
   .shot > .frame__img, .shot > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
-  #computer .shot > img { object-position: 50% 50%; }
+  /* the laptop and phone are shown whole: the frame takes the mockup's own shape */
+  #computer .shot { --p-h: auto; aspect-ratio: 12 / 5; }
+  .legal-links { display: flex; gap: var(--s-6); }
   #vault .shot { --p-h: 400px; }
   .shot--price, .shot--faq { margin-top: var(--s-4); }
   .shot--price { --p-h: 560px; }
@@ -95,7 +97,7 @@
   #price .card--plan { height: 100%; }
   #security .shot { --p-h: 100%; }
   #check .shot { --p-h: 560px; }
-  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 590px; } #vault .shot { --p-h: 300px; } }
+  @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 228px; } .shot--price { --p-h: 520px; } #vault .shot { --p-h: 300px; } }
 
   @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
   .hero__proof { margin: var(--s-5) 0 0; }
@@ -121,7 +123,6 @@
     #vault .shot:nth-child(n+2) { display: none; }
     #security .shot { --p-h: 200px; }
     #check .shot { --p-h: 320px; }
-    #computer .shot { --p-h: 320px; }
     .shot--faq { --p-h: 220px; }
   }
   .point { display: grid; gap: var(--s-2); padding: var(--s-5) 0; border-bottom: 1px solid var(--line); }
@@ -196,7 +197,7 @@
           <a class="btn btn--primary" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#security">See why it's safer</a>
         </div>
-        <p class="hero__proof">Free for 20 passwords, 10 codes and 5 notes. One purchase removes the limits.</p>
+        <p class="hero__proof">Free for 20 passwords and 10 codes. One purchase removes every limit.</p>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="Pocket Pass Manager's vault on an iPhone, and a bank login filled with its two-factor code">
         <img class="ly-piece ly-piece--main ppm-hero" src="img/mockups/hero.webp" alt="" width="1200" height="1500" fetchpriority="high">
@@ -315,13 +316,13 @@
           <h3>Free</h3>
           <p class="muted">For trying it with your main accounts</p>
           <p class="plan__price">No cost, no time limit</p>
-          <ul class="checks"><li>20 passwords</li><li>10 two-factor codes</li><li>5 secure notes</li><li>Cards and Wi-Fi networks</li><li>AutoFill with Face ID</li><li>No account to create</li></ul>
+          <ul class="checks"><li>20 passwords and 10 two-factor codes</li><li>5 sign-in items and 5 secure notes</li><li>2 cards</li><li>5 Wi-Fi networks and 5 home accessories</li><li>AutoFill with Face ID</li><li>No account to create</li></ul>
         </article>
         <article class="card card--plan span-4 start-9 is-featured">
           <h3>Unlimited</h3>
           <p class="muted">For your whole vault, paid once</p>
           <p class="plan__price">One-time purchase</p>
-          <ul class="checks"><li>Unlimited passwords</li><li>Unlimited two-factor codes</li><li>Unlimited notes</li><li>Unlimited cards and Wi-Fi</li><li>Paid once, no subscription</li><li>Restored on a new iPhone</li></ul>
+          <ul class="checks"><li>Unlimited passwords</li><li>Unlimited two-factor codes</li><li>Unlimited notes</li><li>Unlimited cards, Wi-Fi and accessories</li><li>Paid once, no subscription</li><li>Restored on a new iPhone</li></ul>
         </article>
       </div>
     </div>
@@ -351,7 +352,7 @@
           <div class="faq__item"><h3>Can you reset my master password?</h3><p>No. We have no copy of your vault or your password, so nobody can reset it.</p></div>
           <div class="faq__item"><h3>Does the app work on iPad, Mac or Android?</h3><p>The app is for iPhone only. On a computer you open your vault in a browser over your Wi-Fi.</p></div>
           <div class="faq__item"><h3>Can I bring my passwords from another app?</h3><p>Yes. Export a CSV file from your old password manager and import it.</p></div>
-          <div class="faq__item"><h3>Who makes Pocket Pass Manager?</h3><p>Jorge Frias, an independent developer in Spain, through Reliby Solutions S.L.</p></div>
+          <div class="faq__item"><h3>Who makes Pocket Pass Manager?</h3><p>Jorge Frias, an independent software engineer in Spain with a degree in AI and a background in PKI, the public-key systems behind signatures and certificates.</p></div>
         </div>
       </div>
     </div>
@@ -363,7 +364,7 @@
     <div class="closing__cta close--type">
       <div class="section-head">
         <h2 id="close-h">Download Pocket Pass Manager</h2>
-        <p>Free for 20 passwords, 10 codes and 5 notes. No account to create.</p>
+        <p>Free for 20 passwords and 10 codes. No account to create.</p>
       </div>
       <a class="btn btn--primary btn--xl btn--wide" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
@@ -379,9 +380,8 @@
         <div class="span-2 footer__col"><h3>Maker</h3><ul><li><a href="https://jorgefrias.eu">Jorge Frias</a></li><li><a href="https://x.com/PocketPassApp">Pocket Pass on X</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 Reliby Solutions S.L.</span>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
+        <span>&copy; 2026 Jorge Frias</span>
+        <span class="legal-links"><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a></span>
       </div>
     </div>
   </div>
