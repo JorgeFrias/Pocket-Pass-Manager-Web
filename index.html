@@ -114,7 +114,18 @@ h2, .t-h2 { font-size: calc(var(--t-h2) * 0.9); line-height: 1.18; }
   @media (max-width: 639px) { .shot { --p-h: 260px; } #everyday .shot { --p-h: 216px; } .shot--price { --p-h: 520px; } #vault .shot { --p-h: 300px; } }
 
   @media (min-width: 1024px) and (max-width: 1279px) { .hero .btn-row { flex-direction: column; align-items: flex-start; } }
+  /* the free-plan note belongs to the Download button: they stack together, the secondary link lines up with the button */
+  .hero__actions { align-items: flex-start; }
+  .hero__buy { display: grid; justify-items: start; gap: var(--s-2); }
+  .hero__note { margin: 0; font-size: var(--t-small, 0.9375rem); }
+  @media (max-width: 639px) { .hero__actions { align-items: stretch; } .hero__buy { justify-items: stretch; } .hero__note { text-align: center; } }
   .hero__proof { margin: var(--s-5) 0 0; }
+  .rating { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s-2); }
+  .stars { position: relative; display: inline-block; width: 105px; height: 20px; color: var(--line-strong); }
+  .stars svg { display: block; width: 105px; max-width: none; height: 20px; fill: currentColor; }
+  /* each star is 24 wide on a 26 step: a score of n fills n stars and the gaps between them */
+  .stars__fill { position: absolute; inset: 0 auto 0 0; overflow: hidden; color: #f5b400; width: calc(var(--rating) * 26 / 126 * 100%); }
+  .rating__score { font-weight: 600; }
   /* small laptops: the feature captures a little lower so both rows keep to their screens */
   @media (min-width: 1024px) and (max-width: 1279px) { #everyday .shot { --p-h: 260px; } .shot--price { --p-h: 400px; } .shot--faq { --p-h: 260px; } }
   /* the tablet, held upright: the three vault captures stay in one row; the split captures keep a real height */
@@ -220,11 +231,17 @@ h2, .t-h2 { font-size: calc(var(--t-h2) * 0.9); line-height: 1.18; }
       <div class="hero__text span-5">
         <h1 id="hero-h">Offline password manager and 2FA for iPhone</h1>
         <p class="hero__lead">Pocket Pass Manager fills your logins and two-factor codes from the keyboard. The vault is encrypted on your iPhone and never leaves it unless you send a backup.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <div class="btn-row hero__actions">
+          <div class="hero__buy">
+            <a class="btn btn--primary" href="https://apps.apple.com/us/app/pocket-pass-manager/id1563839314">Download for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <p class="hero__note muted">Free for 20 passwords and 10 codes.</p>
+          </div>
           <a class="btn btn--secondary" href="#security">See why it's safer</a>
         </div>
-        <p class="hero__proof"><!-- US App Store rating, checked 10 December 2026: update with the aggregateRating below -->Rated 4.5 out of 5 from 24 App Store ratings. Free for 20 passwords and 10 codes.</p>
+        <div class="hero__proof">
+          <!-- US App Store rating, checked 10 December 2026: update the score, the star fill (--rating) and the aggregateRating below together; show the rating count again once it reaches the hundreds -->
+          <p class="rating"><span class="stars" style="--rating: 4.5" role="img" aria-label="Rated 4.5 out of 5"><svg viewBox="0 0 126 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M38 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L38 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M64 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L64 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M90 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L90 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M116 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L116 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg><span class="stars__fill"><svg viewBox="0 0 126 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M38 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L38 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M64 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L64 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M90 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L90 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/><path d="M116 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L116 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span></span><span class="rating__score">4.5</span><span class="muted">on the App Store</span></p>
+        </div>
       </div>
       <div class="hero__art span-6 start-7" role="img" aria-label="Pocket Pass Manager's vault on an iPhone, and a bank login filled with its two-factor code">
         <img class="ly-piece ly-piece--main ppm-hero" src="img/mockups/hero.webp" srcset="img/mockups/hero-800.webp 800w, img/mockups/hero-1400.webp 1400w, img/mockups/hero.webp 2400w" sizes="(max-width: 1023px) 100vw, 50vw" alt="" width="1200" height="1500" fetchpriority="high">
