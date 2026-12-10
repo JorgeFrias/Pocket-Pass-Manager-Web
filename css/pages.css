@@ -37,16 +37,19 @@
 .doc a:hover, .doc-summary p a:hover, .support-side p a:hover { text-decoration-color: currentColor; }
 
 .doc h3 { font: 500 var(--t-body)/1.4 var(--font-text); margin-top: var(--s-2); }
-.doc-summary .btn { align-self: flex-start; justify-self: start; }
+.doc-summary .btn { align-self: flex-start; justify-self: start; margin-top: auto; }
 
 /* a comparison: three columns, each row a small card on a phone */
-.cmp { border: 1px solid var(--line); border-radius: var(--r-md, 12px); }
+.cmp { border: 1px solid var(--line); border-radius: var(--r-md, 12px); overflow: hidden; }
 .cmp table { width: 100%; border-collapse: collapse; font-size: var(--t-small, 0.9375rem); line-height: 1.45; }
 .cmp th, .cmp td { text-align: left; vertical-align: top; padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
 .cmp tbody tr:last-child > * { border-bottom: 0; }
 .cmp thead th { font-weight: 600; background: var(--surface); }
 .cmp tbody th { font-weight: 500; color: var(--muted); width: 30%; }
 .cmp--3 tbody th { width: 22%; }
+/* our column, always second: the accent on its head, a tint down its cells */
+.cmp thead th:nth-child(2) { background: var(--accent); color: var(--accent-ink); }
+.cmp tbody td:nth-child(2) { background: color-mix(in oklab, var(--accent) 12%, var(--bg)); font-weight: 500; }
 @media (max-width: 639px) {
   .cmp thead { display: none; }
   .cmp tr, .cmp th, .cmp td { display: block; }
@@ -54,6 +57,7 @@
   .cmp tbody tr:last-child { border-bottom: 0; }
   .cmp tbody th { width: auto; padding: 0 0 var(--s-2); border: 0; color: var(--ink); font-weight: 600; }
   .cmp td { padding: var(--s-1) 0; border: 0; }
+  .cmp tbody td:nth-child(2) { padding: var(--s-2) var(--s-3); margin: var(--s-1) 0; border-radius: var(--r-sm, 8px); }
   .cmp td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 12px; }
 }
 .cmp__note { font-size: var(--t-small, 0.9375rem); color: var(--muted); }
