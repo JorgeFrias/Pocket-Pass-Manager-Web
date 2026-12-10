@@ -33,8 +33,29 @@
 .doc__part:last-child { border-bottom: 0; padding-bottom: 0; }
 .doc__part h2 { font: 500 var(--t-h3)/1.2 var(--font-text); letter-spacing: -0.01em; }
 .doc p, .doc-summary p { max-width: 64ch; }
-.doc a, .doc-summary a, .support-side p a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
-.doc a:hover, .doc-summary a:hover, .support-side p a:hover { text-decoration-color: currentColor; }
+.doc a, .doc-summary p a, .support-side p a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
+.doc a:hover, .doc-summary p a:hover, .support-side p a:hover { text-decoration-color: currentColor; }
+
+.doc h3 { font: 500 var(--t-body)/1.4 var(--font-text); margin-top: var(--s-2); }
+.doc-summary .btn { align-self: flex-start; justify-self: start; }
+
+/* a comparison: three columns, each row a small card on a phone */
+.cmp { border: 1px solid var(--line); border-radius: var(--r-md, 12px); }
+.cmp table { width: 100%; border-collapse: collapse; font-size: var(--t-small, 0.9375rem); line-height: 1.45; }
+.cmp th, .cmp td { text-align: left; vertical-align: top; padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+.cmp tbody tr:last-child > * { border-bottom: 0; }
+.cmp thead th { font-weight: 600; background: var(--surface); }
+.cmp tbody th { font-weight: 500; color: var(--muted); width: 30%; }
+@media (max-width: 639px) {
+  .cmp thead { display: none; }
+  .cmp tr, .cmp th, .cmp td { display: block; }
+  .cmp tbody tr { padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+  .cmp tbody tr:last-child { border-bottom: 0; }
+  .cmp tbody th { width: auto; padding: 0 0 var(--s-2); border: 0; color: var(--ink); font-weight: 600; }
+  .cmp td { padding: var(--s-1) 0; border: 0; }
+  .cmp td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 12px; }
+}
+.cmp__note { font-size: var(--t-small, 0.9375rem); color: var(--muted); }
 
 /* support: the email card stays in view beside the questions */
 .support-side { position: sticky; top: calc(var(--nav-h, 64px) + var(--s-6)); }
