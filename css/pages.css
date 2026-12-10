@@ -46,6 +46,7 @@
 .cmp tbody tr:last-child > * { border-bottom: 0; }
 .cmp thead th { font-weight: 600; background: var(--surface); }
 .cmp tbody th { font-weight: 500; color: var(--muted); width: 30%; }
+.cmp--3 tbody th { width: 22%; }
 @media (max-width: 639px) {
   .cmp thead { display: none; }
   .cmp tr, .cmp th, .cmp td { display: block; }
